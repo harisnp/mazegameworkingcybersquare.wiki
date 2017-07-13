@@ -9,7 +9,7 @@ You need to follow the following steps :
 3. Open the browser and type http://127.0.0.1:8080/maze.html?lang=en&level=1&skin=0
 4. You are done. 
 
-It has only the maze game. There are many files which I created as a part of learning it. You don't have to bother about it(Sorry, I didn't get time to clean it up). maze.html is the main file and from there you can figure out all the files used. 
+It has only the maze game. There are many files which I created as a part of learning blockly and gaming. You don't have to bother about it(Sorry, I didn't get time to clean it up). maze.html is the main file and from there you can figure out all the files used. 
 ----- 
 Related issues : 
 
